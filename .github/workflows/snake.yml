@@ -16,9 +16,10 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
+          # Colores del portafolio: ámbar de la lámpara sobre azul noche
           outputs: |
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-            dist/github-contribution-grid-snake.svg?palette=github-light
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#f6b058&color_dots=#1d2245,#4a3a2c,#8a6234,#c88a42,#f6b058
+            dist/github-contribution-grid-snake.svg?color_snake=#c8650f&color_dots=#e8edf4,#f3d6b0,#e9b26f,#d98a35,#c8650f
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
